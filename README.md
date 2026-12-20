@@ -51,5 +51,5 @@ Proyek ini dibuat untuk memenuhi **Tugas Akhir Dasar-Dasar Pemrograman (DDP) —
 
 - **Muhammad Hamdani** — `0110226001`
 - **Muhammad Nabil** — `0110226018`
-- ** Muhammad Fathar Ikhsan** — `0110226034`
+- **Muhammad Fathar Ikhsan** — `0110226034`
 - **Zulfikar Syauki Nur** — `0110226033`
