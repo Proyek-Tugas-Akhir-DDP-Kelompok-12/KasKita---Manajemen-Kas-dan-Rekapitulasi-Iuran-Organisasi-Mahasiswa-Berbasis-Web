@@ -53,3 +53,13 @@ Proyek ini dibuat untuk memenuhi **Tugas Akhir Dasar-Dasar Pemrograman (DDP) —
 - **Muhammad Nabil** — `0110226018`
 - **Muhammad Fathar Ikhsan** — `0110226034`
 - **Zulfikar Syauki Nur** — `0110226033`
+
+ ## Penggunaan AI
+
+Dalam pengerjaan proyek ini, kami menggunakan bantuan Claude dan gemini untuk:
+
+- membantu menyusun draf lapora dari kode proyek
+- buat nyari referensi topik atau judul
+- coding
+
+Seluruh kode dan hasil dari AI sudah kami baca, uji, dan sesuaikan sendiri, dan kami memahami cara kerjanya.
