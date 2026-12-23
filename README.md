@@ -47,6 +47,16 @@ Proyek ini dibuat untuk memenuhi **Tugas Akhir Dasar-Dasar Pemrograman (DDP) —
 
 *Catatan: Data sementara disimpan di `st.session_state` (akan ter-reset jika halaman di-refresh). Gunakan tombol **Unduh CSV** di menu **Laporan** untuk menyimpan data.*
 
+## Pengujian
+
+File `uji_logika.py` berisi 6 skenario uji untuk fungsi di `logika.py`.
+
+```
+python uji_logika.py -v
+```
+
+---
+
 ## Tim Pengembang (Kelompok 12)
 
 - **Muhammad Hamdani** — `0110226001`
